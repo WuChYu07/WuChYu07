@@ -8,7 +8,7 @@ Before this I studied Computer Science and Information Engineering in Taiwan and
 
 | Project | What it is |
 |---|---|
-| [Komorebi](https://github.com/WuChYu07/Jp-learning) | Japanese learning app with spaced-repetition review and AI-graded quizzes (FastAPI, React, Supabase, Gemini), built with AI coding agents |
+| [Komorebi](https://github.com/WuChYu07/Jp-learning) | Japanese learning app with spaced-repetition review and AI-graded quizzes (FastAPI, React, Supabase, Gemini) |
 | [melbourne-weather-sentiment-analytics](https://github.com/WuChYu07/melbourne-weather-sentiment-analytics) | Social and weather sentiment pipeline with FastAPI, Elasticsearch and Kubernetes (my part of a group project) |
 | [parallel-bpe](https://github.com/WuChYu07/parallel-bpe) | Parallel tokeniser training in C++ with OpenMP and MPI |
 | [Routing-with-reinforcement-learning](https://github.com/WuChYu07/Routing-with-reinforcement-learning) | Undergraduate capstone on chip routing with reinforcement learning |
