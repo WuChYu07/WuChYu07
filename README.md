@@ -8,15 +8,16 @@ Before this I studied Computer Science and Information Engineering in Taiwan and
 
 | Project | What it is |
 |---|---|
-| [parallel-bpe](https://github.com/WuChYu07/parallel-bpe) | Parallel tokeniser training in C++ with OpenMP and MPI |
+| [Komorebi](https://github.com/WuChYu07/Jp-learning) | Japanese learning app with spaced-repetition review and AI-graded quizzes (FastAPI, React, Supabase, Gemini), built with AI coding agents |
 | [melbourne-weather-sentiment-analytics](https://github.com/WuChYu07/melbourne-weather-sentiment-analytics) | Social and weather sentiment pipeline with FastAPI, Elasticsearch and Kubernetes (my part of a group project) |
-| [hdb-resale-price-prediction](https://github.com/WuChYu07/hdb-resale-price-prediction) | Group machine learning project; I worked on data and features |
+| [parallel-bpe](https://github.com/WuChYu07/parallel-bpe) | Parallel tokeniser training in C++ with OpenMP and MPI |
 | [Routing-with-reinforcement-learning](https://github.com/WuChYu07/Routing-with-reinforcement-learning) | Undergraduate capstone on chip routing with reinforcement learning |
-| [collaborative-whiteboard](https://github.com/WuChYu07/collaborative-whiteboard) | Real-time multi-user whiteboard with Java RMI |
+| [hdb-resale-price-prediction](https://github.com/WuChYu07/hdb-resale-price-prediction) | Group machine learning project; I worked on data and features |
 | [dictionary-service](https://github.com/WuChYu07/dictionary-service) | Multithreaded client/server over Java sockets |
+| [collaborative-whiteboard](https://github.com/WuChYu07/collaborative-whiteboard) | Real-time multi-user whiteboard with Java RMI |
 
 ## Tools
-C++, Python, Java, C#, SQL, FastAPI, Docker, Kubernetes
+C++, Python, Java, C#, SQL, FastAPI, React, Docker, Kubernetes
 
 ## Currently learning
 AWS, testing, and working with AI coding agents.
